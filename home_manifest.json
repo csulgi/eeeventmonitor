@@ -1,0 +1,84 @@
+{
+ "2026-12-07": [
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-07/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-07/LT.jpg"
+  }
+ ],
+ "2026-12-06": [
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-06/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-06/LT.jpg"
+  }
+ ],
+ "2026-12-05": [
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-05/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-05/LT.jpg"
+  }
+ ],
+ "2026-12-04": [
+  {
+   "site": "CJ온스타일",
+   "file": "home/2026-12-04/CJ.jpg"
+  },
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-04/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-04/LT.jpg"
+  }
+ ],
+ "2026-12-03": [
+  {
+   "site": "CJ온스타일",
+   "file": "home/2026-12-03/CJ.jpg"
+  },
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-03/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-03/LT.jpg"
+  }
+ ],
+ "2026-12-02": [
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-02/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-02/LT.jpg"
+  },
+  {
+   "site": "CJ온스타일",
+   "file": "home/2026-12-02/CJ.jpg"
+  }
+ ],
+ "2026-12-01": [
+  {
+   "site": "GS샵",
+   "file": "home/2026-12-01/GS.jpg"
+  },
+  {
+   "site": "롯데홈쇼핑",
+   "file": "home/2026-12-01/LT.jpg"
+  }
+ ]
+}
